@@ -1,5 +1,6 @@
 dependencies = [
-  dependency('llvm')
+  dependency('llvm', method : 'config-tool'),
+  dependency('threads'),
 ]
 
 sources = ['jada_lib.c']
